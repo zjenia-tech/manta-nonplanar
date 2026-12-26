@@ -1,0 +1,16 @@
+Non-planar for OrcaSlicer • Continuous Solid Spiral V6
+Copyright (C) 2026 AnteDfff5, with Claude as co-author.
+Original project https://github.com/AnteDfff5/Non-Planar-OrcaSlicer-Plugin
+Upstream base 584f2c0fb898510330b5169033698188fee7c342
+Experimental V6 contribution https://github.com/AnteDfff5/Non-Planar-OrcaSlicer-Plugin/pull/3
+Corresponding source, tests and build instructions
+https://github.com/zjenia-tech/Non-Planar-OrcaSlicer-Plugin/tree/d885ded5ee2dc73d7766beb0ade8b626a77a57cf
+
+The installable Python file is the unmodified V6 build 3bccc47, including
+the source blocks for the plugin, its UI and the OrcaSlicer adapter.
+SHA-256  f15cb3dd05923fb37550f9f59df79e5cf0e3573bc22b3182de122f61d68857d6
+The files under scripts/nonplanar_orca are unmodified source modules from
+the same revision. Manta adds a separate offline STL and report interface.
+The Non-planar sources, V6 additions and Manta integration are distributed
+under AGPL-3.0-or-later. See LICENSE for terms and warranty disclaimer.
+This is an experimental contributor build. It uses the original plugin key.
