@@ -1,0 +1,14 @@
+interface:
+  display_name: Manta
+  short_description: Preview V6 solid spirals and inspect nonplanar prints
+  default_prompt: Use $manta to compare a V6 spiral with straight passes on my STL
+    and show the center and clearance checks.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
